@@ -40,6 +40,7 @@
         "clue/reactphp-ssh-proxy": "^1.4",
         "clue/socks-react": "^1.4",
         "phpunit/phpunit": "^9.6 || ^5.7 || ^4.8.36",
+        "phpstan/phpstan": "^2.1",
         "react/async": "^4.2 || ^3 || ^2",
         "react/promise-stream": "^1.4",
         "react/promise-timer": "^1.11"
@@ -55,6 +56,7 @@
         }
     },
     "scripts": {
-        "lint": "php -l src/*.php src/**/*.php tests/*.php tests/**/*.php"
+        "lint": "php -l src/*.php src/**/*.php tests/*.php tests/**/*.php",
+        "phpstan": "phpstan analyse"
     }
 }
