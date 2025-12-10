@@ -53,5 +53,8 @@
         "psr-4": {
             "React\\Tests\\Http\\": "tests/"
         }
+    },
+    "scripts": {
+        "lint": "php -l src/*.php src/**/*.php tests/*.php tests/**/*.php"
     }
 }
